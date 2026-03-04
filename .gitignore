@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary runtime folders
+temp_uploads/
+outputs/
+results/
+
+# Local datasets
+data/
+
+# Notebooks (optional but recommended)
+notebooks/
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
